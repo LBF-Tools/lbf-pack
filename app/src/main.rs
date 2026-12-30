@@ -11,7 +11,7 @@ use lbf_core::{AppPaths, CommonSettings, ToolInfo, settings as cfg, single_insta
 
 pub const TOOL: ToolInfo = ToolInfo { id: "pack", name: "LBF Pack", version: env!("CARGO_PKG_VERSION") };
 pub const WINDOW_CLASS: &str = "LBF.Pack.Main";
-const FTL: &[(&str, &str)] = &[("en", include_str!("../i18n/en/lbfpack.ftl")), ("fa", include_str!("../i18n/fa/lbfpack.ftl"))];
+pub const FTL: &[(&str, &str)] = &[("en", include_str!("../i18n/en/lbfpack.ftl")), ("fa", include_str!("../i18n/fa/lbfpack.ftl"))];
 
 fn main() {
     let args: Vec<String> = std::env::args()
