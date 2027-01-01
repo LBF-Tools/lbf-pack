@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.1 — unreleased
+## 0.1.1 — 2027-01-01
 
 - The progress bar is dark in the dark theme, and the selected file can be seen there while the keyboard is somewhere else.
 - Settings survive a power cut; a damaged settings file is kept as `….toml.broken`; and when another program holds the file at
