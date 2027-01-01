@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — unreleased
+
+- The progress bar is dark in the dark theme, and the selected file can be seen there while the keyboard is somewhere else.
+- Settings survive a power cut; a damaged settings file is kept as `….toml.broken`; and when another program holds the file at
+  the start, it is no longer replaced by the standard settings.
+
 ## 0.1.0 — 2026-12-30
 
 - New SDK crate lbf-archive: detect, list, extract and create; zip (Deflate, AES-256), 7z (LZMA2, AES-256, encrypted headers), tar / tar.gz / tar.xz / tar.zst, gz / xz / zst, cab, lzh; zip-slip protection, name sanitising, legacy zip name encoding detection, smart extract destination.
